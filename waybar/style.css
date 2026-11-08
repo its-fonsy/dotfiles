@@ -1,12 +1,12 @@
 * {
     border-radius: 0;
-    font-family: "Ubuntu Mono", monospace;
-    font-size: 15px;
-    min-height: 19px;
+    font-family: "Iosevka", monospace;
+    font-size: 17px;
+    min-height: 30px;
 }
 
 window#waybar {
-    background-color: #000000;
+    background-color: #111111;
     color: #ffffff;
 }
 

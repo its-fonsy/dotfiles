@@ -1,20 +1,17 @@
 {
     "layer": "top",	
-    "position": "top",
-    // "height": 24,
+    "position": "bottom",
+    "height": 25,
 
-    "modules-left": ["sway/mode"],
-    "modules-center": [
-        "sway/workspaces",
-        "clock",
-        "tray"
-    ],
+    "modules-left": [ "sway/workspaces", "sway/mode" ],
+    "modules-center": [ "clock" ],
     "modules-right": [
         "network",
         "custom/network-speed",
         "disk",
         "cpu",
-        "memory"
+        "memory",
+        "tray"
     ],
 
     "clock": {
