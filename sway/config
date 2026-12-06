@@ -63,7 +63,7 @@ bindsym $mod+Shift+q kill
 bindsym $mod+Return exec $term
 bindsym $mod+b exec $browser
 bindsym $mod+m exec $fileManager
-bindsym $mod+d exec --no-startup-id wmenu-run
+bindsym $mod+d exec fuzzel --width=70 --lines=20
 
 # change focus
 bindsym $mod+h focus left
